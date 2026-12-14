@@ -1,0 +1,26 @@
+/* Image and text of the pause banner. The chosen look is set inline (scripts/banner.js). */
+.npt-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: max-content;
+    max-width: 100vw;
+}
+
+.npt-content > img {
+    flex: none;
+}
+
+.npt-content > figcaption {
+    max-width: 100%;
+    padding: 0 1rem;
+    text-align: center;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+}
+
+/* The window has two tabs of different height: long ones scroll on small screens */
+.npt-config .tab.scrollable {
+    max-height: 65vh;
+}

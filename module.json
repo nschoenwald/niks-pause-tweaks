@@ -1,0 +1,60 @@
+{
+  "id": "niks-pause-tweaks",
+  "title": "Nik's Pause Tweaks",
+  "description": "<p>Your own banner for the paused game: choose the image, the text, the font, the position and the animation. Based on Alternative Pause Icon by Freeze.</p>",
+  "url": "https://github.com/nschoenwald/niks-pause-tweaks",
+  "manifest": "https://github.com/nschoenwald/niks-pause-tweaks/releases/latest/download/module.json",
+  "download": "https://github.com/nschoenwald/niks-pause-tweaks/releases/latest/download/module.zip",
+  "bugs": "https://github.com/nschoenwald/niks-pause-tweaks/issues",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE",
+  "version": "14.0.0",
+  "authors": [
+    {
+      "name": "nikolai.sw"
+    },
+    {
+      "name": "Freeze",
+      "url": "https://gitlab.com/Freeze020",
+      "discord": "Freeze#2689"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/style.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json"
+    },
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "relationships": {
+    "conflicts": [
+      {
+        "id": "pause-icon",
+        "type": "module",
+        "reason": "Nik's Pause Tweaks is a fork of this module. Use only one of the two."
+      }
+    ]
+  }
+}

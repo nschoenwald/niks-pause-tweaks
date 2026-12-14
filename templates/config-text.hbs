@@ -1,0 +1,62 @@
+<section class="tab standard-form scrollable {{ tabs.text.cssClass }}" data-group="main" data-tab="text">
+    <div class="form-group">
+        <label for="{{ rootId }}-showText">{{ localize "NPT.config.showText.label" }}</label>
+        <div class="form-fields">
+            <input type="checkbox" id="{{ rootId }}-showText" name="showText" {{ checked banner.showText }}>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-text">{{ localize "NPT.config.text.label" }}</label>
+        <div class="form-fields">
+            <input type="text" id="{{ rootId }}-text" name="text" value="{{ banner.text }}" placeholder="{{ defaultText }}">
+        </div>
+        <p class="hint">{{ localize "NPT.config.text.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-color">{{ localize "NPT.config.color.label" }}</label>
+        <div class="form-fields">
+            <color-picker id="{{ rootId }}-color" name="color" value="{{ banner.color }}" placeholder="#ada7b8"></color-picker>
+        </div>
+        <p class="hint">{{ localize "NPT.config.color.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-fontFamily">{{ localize "NPT.config.fontFamily.label" }}</label>
+        <div class="form-fields">
+            <select id="{{ rootId }}-fontFamily" name="fontFamily">{{ selectOptions fonts selected=banner.fontFamily }}</select>
+        </div>
+        <p class="hint">{{ localize "NPT.config.fontFamily.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-fontWeight">{{ localize "NPT.config.fontWeight.label" }}</label>
+        <div class="form-fields">
+            <select id="{{ rootId }}-fontWeight" name="fontWeight">{{ selectOptions weights selected=banner.fontWeight }}</select>
+        </div>
+        <p class="hint">{{ localize "NPT.config.fontWeight.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-fontStyle">{{ localize "NPT.config.fontStyle.label" }}</label>
+        <div class="form-fields">
+            <select id="{{ rootId }}-fontStyle" name="fontStyle">{{ selectOptions styles selected=banner.fontStyle }}</select>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-fontSize">{{ localize "NPT.config.fontSize.label" }}</label>
+        <div class="form-fields">
+            <input type="number" id="{{ rootId }}-fontSize" name="fontSize" value="{{ banner.fontSize }}" min="0.1" step="any">
+        </div>
+        <p class="hint">{{ localize "NPT.config.fontSize.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-textTransform">{{ localize "NPT.config.textTransform.label" }}</label>
+        <div class="form-fields">
+            <select id="{{ rootId }}-textTransform" name="textTransform">{{ selectOptions textTransforms selected=banner.textTransform localize=true }}</select>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-shadow">{{ localize "NPT.config.shadow.label" }}</label>
+        <div class="form-fields">
+            <input type="checkbox" id="{{ rootId }}-shadow" name="shadow" {{ checked banner.shadow }}>
+        </div>
+        <p class="hint">{{ localize "NPT.config.shadow.hint" }}</p>
+    </div>
+</section>

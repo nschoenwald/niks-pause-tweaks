@@ -1,0 +1,67 @@
+{
+  "NPT": {
+    "config": {
+      "tabs": {
+        "image": "Imagen y aspecto",
+        "text": "Fuente y texto"
+      },
+      "opacity": {
+        "label": "Opacidad (%)",
+        "hint": "Valor entre 0 y 100, cuanto menor más traslúcido."
+      },
+      "size": {
+        "label": "Dimensiones",
+        "width": "Ancho",
+        "height": "Alto"
+      },
+      "speed": {
+        "hint": "Segundos por cada rotación, establezca a 0 para que no haya rotación."
+      },
+      "positionX": {
+        "label": "Posición horizontal",
+        "hint": "Posición horizontal del icono de pausa en la pantalla, -50 is el punto más a la izquierda, 50 es el punto más a la derecha, funciona mejor cuando se desactiva la opción gradiente."
+      },
+      "positionY": {
+        "label": "Posición vertical",
+        "hint": "Posición vertical del icono de pausa en la pantalla, 0 es el punto más arriba, 100 el más abajo."
+      },
+      "gradient": {
+        "label": "Gradiente (activar/desactivar)",
+        "hint": "Al habilitarlo se muestra el gradiente por defecto bajo el icono de pausa y el texto."
+      },
+      "pulse": {
+        "label": "Pulso en la animación",
+        "hint": "Al habilitarlo el icono de pausa y el texto comenzarán a pulsar lentamente."
+      },
+      "text": {
+        "label": "Mensaje de pausa"
+      },
+      "color": {
+        "label": "Color"
+      },
+      "fontFamily": {
+        "label": "Nombre de la fuente"
+      },
+      "fontWeight": {
+        "label": "Peso de la fuente",
+        "hint": "Cuanto mayor el valor, más negrita. No todas las fuentes tienen esta característica."
+      },
+      "fontStyle": {
+        "label": "Estilo de la fuente"
+      },
+      "fontSize": {
+        "label": "Tamaño de la fuente"
+      },
+      "textTransform": {
+        "label": "Opciones de texto",
+        "none": "Respeta el texto original",
+        "uppercase": "Todo mayúsculas",
+        "capitalize": "Primera letra de cada palabra en mayúsculas"
+      },
+      "shadow": {
+        "label": "Sombra paralela (on/off)",
+        "hint": "Cuando se activa, aparecerá una sombra paralela en el texto"
+      }
+    }
+  }
+}

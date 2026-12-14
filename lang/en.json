@@ -1,0 +1,100 @@
+{
+  "NPT": {
+    "settings": {
+      "menu": {
+        "name": "Pause Banner",
+        "label": "Change Pause Banner",
+        "hint": "Choose the image, text, font, position and animation of the banner that is shown while the game is paused."
+      }
+    },
+    "config": {
+      "title": "Pause Banner",
+      "intro": "Tip: pause the game, then you see every change as soon as you save it.",
+      "default": "Default",
+      "save": "Save",
+      "reset": "Restore Original Banner",
+      "resetConfirm": "Delete your look and show the original banner of Foundry or the game system again?",
+      "tabs": {
+        "image": "Image and Look",
+        "text": "Font and Text"
+      },
+      "image": {
+        "label": "Image",
+        "hint": "Leave it empty to show no image."
+      },
+      "opacity": {
+        "label": "Opacity (%)",
+        "hint": "Lower values make the image more transparent."
+      },
+      "size": {
+        "label": "Size (Pixels)",
+        "width": "Width",
+        "height": "Height",
+        "hint": "The image keeps its proportions and is fitted into this area."
+      },
+      "speed": {
+        "label": "Seconds per Rotation",
+        "hint": "Lower values turn the image faster. 0 is no rotation."
+      },
+      "positionX": {
+        "label": "Horizontal Position",
+        "hint": "-50 is the left edge of the screen, 50 the right edge. Away from the center, it looks best without the gradient."
+      },
+      "positionY": {
+        "label": "Vertical Position",
+        "hint": "0 is the top edge of the screen, 100 the bottom edge."
+      },
+      "gradient": {
+        "label": "Gradient",
+        "hint": "Shows the dark band behind the image and the text."
+      },
+      "pulse": {
+        "label": "Pulsing Animation",
+        "hint": "The image and the text slowly grow and shrink."
+      },
+      "showText": {
+        "label": "Show Text"
+      },
+      "text": {
+        "label": "Text",
+        "hint": "Leave it empty for Foundry's text. Everyone sees it in their own language."
+      },
+      "color": {
+        "label": "Color",
+        "hint": "A hex code (#EEEEEE) or an HTML color name (CornflowerBlue). Leave it empty for Foundry's color."
+      },
+      "fontFamily": {
+        "label": "Font",
+        "hint": "You can add fonts under Configure Settings → Additional Fonts.",
+        "core": "Included Fonts",
+        "custom": "Added Fonts"
+      },
+      "fontWeight": {
+        "label": "Font Weight",
+        "hint": "Higher values are bolder. The default is bold."
+      },
+      "fontStyle": {
+        "label": "Font Style"
+      },
+      "fontSize": {
+        "label": "Font Size (em)",
+        "hint": "The default is 1.6."
+      },
+      "textTransform": {
+        "label": "Capitalization",
+        "none": "As entered",
+        "uppercase": "All letters uppercase",
+        "capitalize": "First letter of every word uppercase"
+      },
+      "shadow": {
+        "label": "Shadow",
+        "hint": "Shows a soft dark shadow around the text."
+      }
+    },
+    "notifications": {
+      "saved": "The pause banner was saved.",
+      "migrated": "Nik's Pause Tweaks: the look of Alternative Pause Icon was copied.",
+      "legacyActive": "Nik's Pause Tweaks is turned off because Alternative Pause Icon is active. Deactivate Alternative Pause Icon to use it."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "NPT": {
+    "settings": {
+      "menu": {
+        "name": "Pausenbanner",
+        "label": "Pausenbanner ändern",
+        "hint": "Wähle Bild, Text, Schrift, Position und Animation des Banners, das bei pausiertem Spiel erscheint."
+      }
+    },
+    "config": {
+      "title": "Pausenbanner",
+      "intro": "Tipp: Pausiere das Spiel, dann siehst du jede Änderung, sobald du sie speicherst.",
+      "default": "Standard",
+      "save": "Speichern",
+      "reset": "Ursprüngliches Banner",
+      "resetConfirm": "Dein Aussehen löschen und wieder das ursprüngliche Banner von Foundry oder dem Spielsystem anzeigen?",
+      "tabs": {
+        "image": "Bild und Aussehen",
+        "text": "Schrift und Text"
+      },
+      "image": {
+        "label": "Bild",
+        "hint": "Leer lassen, um kein Bild anzuzeigen."
+      },
+      "opacity": {
+        "label": "Deckkraft (%)",
+        "hint": "Niedrigere Werte machen das Bild durchsichtiger."
+      },
+      "size": {
+        "label": "Größe (Pixel)",
+        "width": "Breite",
+        "height": "Höhe",
+        "hint": "Das Bild behält sein Seitenverhältnis und wird in diese Fläche eingepasst."
+      },
+      "speed": {
+        "label": "Sekunden pro Umdrehung",
+        "hint": "Niedrigere Werte drehen das Bild schneller. 0 bedeutet keine Drehung."
+      },
+      "positionX": {
+        "label": "Horizontale Position",
+        "hint": "-50 ist der linke Bildschirmrand, 50 der rechte. Außerhalb der Mitte sieht es ohne Farbverlauf am besten aus."
+      },
+      "positionY": {
+        "label": "Vertikale Position",
+        "hint": "0 ist der obere Bildschirmrand, 100 der untere."
+      },
+      "gradient": {
+        "label": "Farbverlauf",
+        "hint": "Zeigt das dunkle Band hinter Bild und Text."
+      },
+      "pulse": {
+        "label": "Pulsierende Animation",
+        "hint": "Bild und Text werden langsam größer und kleiner."
+      },
+      "showText": {
+        "label": "Text anzeigen"
+      },
+      "text": {
+        "label": "Text",
+        "hint": "Leer lassen für den Text von Foundry. Alle sehen ihn in ihrer eigenen Sprache."
+      },
+      "color": {
+        "label": "Farbe",
+        "hint": "Ein Hexcode (#EEEEEE) oder ein HTML-Farbname (CornflowerBlue). Leer lassen für die Farbe von Foundry."
+      },
+      "fontFamily": {
+        "label": "Schriftart",
+        "hint": "Weitere Schriftarten kannst du in den Spieleinstellungen von Foundry hinzufügen.",
+        "core": "Enthaltene Schriftarten",
+        "custom": "Hinzugefügte Schriftarten"
+      },
+      "fontWeight": {
+        "label": "Schriftstärke",
+        "hint": "Höhere Werte sind fetter. Standard ist fett."
+      },
+      "fontStyle": {
+        "label": "Schriftstil"
+      },
+      "fontSize": {
+        "label": "Schriftgröße (em)",
+        "hint": "Standard ist 1,6."
+      },
+      "textTransform": {
+        "label": "Groß-/Kleinschreibung",
+        "none": "Wie eingegeben",
+        "uppercase": "Alles in Großbuchstaben",
+        "capitalize": "Jedes Wort mit Großbuchstaben beginnen"
+      },
+      "shadow": {
+        "label": "Schatten",
+        "hint": "Zeigt einen weichen, dunklen Schatten um den Text."
+      }
+    },
+    "notifications": {
+      "saved": "Das Pausenbanner wurde gespeichert.",
+      "migrated": "Nik's Pause Tweaks: Das Aussehen von Alternative Pause Icon wurde übernommen.",
+      "legacyActive": "Nik's Pause Tweaks ist ausgeschaltet, weil Alternative Pause Icon aktiv ist. Deaktiviere Alternative Pause Icon, um es zu nutzen."
+    }
+  }
+}

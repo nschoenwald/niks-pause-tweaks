@@ -1,0 +1,62 @@
+<section class="tab standard-form scrollable {{ tabs.image.cssClass }}" data-group="main" data-tab="image">
+    <p class="hint">{{ localize "NPT.config.intro" }}</p>
+    <div class="form-group">
+        <label for="{{ rootId }}-image">{{ localize "NPT.config.image.label" }}</label>
+        <div class="form-fields">
+            <file-picker id="{{ rootId }}-image" type="image" name="image" value="{{ banner.image }}"></file-picker>
+        </div>
+        <p class="hint">{{ localize "NPT.config.image.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-opacity">{{ localize "NPT.config.opacity.label" }}</label>
+        <div class="form-fields">
+            <range-picker id="{{ rootId }}-opacity" name="opacity" value="{{ banner.opacity }}" min="0" max="100" step="1"></range-picker>
+        </div>
+        <p class="hint">{{ localize "NPT.config.opacity.hint" }}</p>
+    </div>
+    <div class="form-group slim">
+        <label>{{ localize "NPT.config.size.label" }}</label>
+        <div class="form-fields">
+            <label for="{{ rootId }}-width">{{ localize "NPT.config.size.width" }}</label>
+            <input type="number" id="{{ rootId }}-width" name="width" value="{{ banner.width }}" min="1" step="1">
+            <label for="{{ rootId }}-height">{{ localize "NPT.config.size.height" }}</label>
+            <input type="number" id="{{ rootId }}-height" name="height" value="{{ banner.height }}" min="1" step="1">
+        </div>
+        <p class="hint">{{ localize "NPT.config.size.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-speed">{{ localize "NPT.config.speed.label" }}</label>
+        <div class="form-fields">
+            <input type="number" id="{{ rootId }}-speed" name="speed" value="{{ banner.speed }}" min="0" step="any">
+        </div>
+        <p class="hint">{{ localize "NPT.config.speed.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-positionX">{{ localize "NPT.config.positionX.label" }}</label>
+        <div class="form-fields">
+            <range-picker id="{{ rootId }}-positionX" name="positionX" value="{{ banner.positionX }}" min="-50" max="50" step="1"></range-picker>
+        </div>
+        <p class="hint">{{ localize "NPT.config.positionX.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-positionY">{{ localize "NPT.config.positionY.label" }}</label>
+        <div class="form-fields">
+            <range-picker id="{{ rootId }}-positionY" name="positionY" value="{{ banner.positionY }}" min="0" max="100" step="1"></range-picker>
+        </div>
+        <p class="hint">{{ localize "NPT.config.positionY.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-gradient">{{ localize "NPT.config.gradient.label" }}</label>
+        <div class="form-fields">
+            <input type="checkbox" id="{{ rootId }}-gradient" name="gradient" {{ checked banner.gradient }}>
+        </div>
+        <p class="hint">{{ localize "NPT.config.gradient.hint" }}</p>
+    </div>
+    <div class="form-group">
+        <label for="{{ rootId }}-pulse">{{ localize "NPT.config.pulse.label" }}</label>
+        <div class="form-fields">
+            <input type="checkbox" id="{{ rootId }}-pulse" name="pulse" {{ checked banner.pulse }}>
+        </div>
+        <p class="hint">{{ localize "NPT.config.pulse.hint" }}</p>
+    </div>
+</section>
